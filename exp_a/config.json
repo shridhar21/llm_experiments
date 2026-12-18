@@ -1,0 +1,14 @@
+{
+ "models": {
+  "llama": "meta-llama/Llama-3.2-3B-Instruct",
+  "gemma": "google/gemma-3-4b-it",
+  "qwen": "Qwen/Qwen3-4B",
+  "smol": "HuggingFaceTB/SmolLM3-3B",
+  "phi": "microsoft/Phi-3.5-mini-instruct"
+ },
+ "revisions": {},
+ "dtype":"bfloat16", "attention":"eager", "max_new_tokens":1024,
+ "seed":4931, "warmups":5, "sample_ms":20, "idle_seconds":5,
+ "rounds":{"pilot":30,"baseline":10,"energy":10,"torch":3,"nsys":3,"ncu":3,"validate":1},
+ "thinking":false, "carbon_g_per_kwh":null
+}
