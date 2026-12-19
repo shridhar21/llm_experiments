@@ -1,0 +1,21 @@
+{
+  "models": {
+    "qwen": "Qwen/Qwen3-4B"
+  },
+  "revisions": {},
+  "dtype": "bfloat16",
+  "attention": "eager",
+  "max_new_tokens": 1024,
+  "seed": 4931,
+  "warmups": 5,
+  "sample_ms": 20,
+  "idle_seconds": 5,
+  "rounds": {
+    "baseline": 3,
+    "energy": 3,
+    "deepspeed": 1
+  },
+  "thinking": false,
+  "carbon_g_per_kwh": null,
+  "question_count": 10
+}
