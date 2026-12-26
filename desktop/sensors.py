@@ -30,7 +30,7 @@ def describe(values):
 class Monitor:
     def __init__(self,folder,cfg,uuid):
         self.n=None
-        self.meta=dict(power_api='unavailable',sample_ms=cfg['sample_ms'],errors={})
+        self.meta=dict(power_api='unavailable',sample_ms=cfg['sample_ms'],apple_sample_ms=cfg.get('apple_sample_ms',500),errors={})
         if uuid:
             try:
                 import pynvml as n
@@ -265,3 +265,7 @@ def energy_fields(a,b,t,idle,ci):
         gpu_co2_g=j/3600000*ci if j is not None and ci is not None else None)
 
 
+
+# Extend platform accounting without rewriting NVML/RAPL paths.
+from apple_energy import install_monitor
+Monitor = install_monitor(Monitor, meters)

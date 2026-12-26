@@ -119,7 +119,7 @@ def main():
 
     cfg['snapshot']=Path(path).name
     cfg['bank_sha']=hashlib.sha256(BOOK.read_bytes()).hexdigest()
-    cfg['code_sha']=hashlib.sha256(b''.join((ROOT/f).read_bytes() for f in ['run.py','engine.py','bank.py','sensors.py','devices.py','meters.py','host.py','flops.py'])).hexdigest()
+    cfg['code_sha']=hashlib.sha256(b''.join((ROOT/f).read_bytes() for f in ['run.py','engine.py','bank.py','sensors.py','devices.py','meters.py','host.py','flops.py','apple_energy.py'])).hexdigest()
     cfg.update(torch=str(torch.__version__),transformers=transformers.__version__)
     base=a.out/a.model/a.mode
     base.mkdir(parents=True,exist_ok=True)
@@ -141,6 +141,10 @@ def main():
     save(base/(session+'.json'),meta)
     monitor=Monitor(base,cfg,gpu_uuid) if a.mode=='energy' else None
     if monitor:
+        if platform.system() == 'Darwin' and (not monitor.meter or not monitor.meter.read()):
+            diagnostics=json.dumps(monitor.meta)
+            monitor.shutdown()
+            raise RuntimeError('Apple energy meter unavailable; run sudo -v and discover first: '+diagnostics)
         monitor.start(session)
     try:
         for i in range(cfg['warmups']):

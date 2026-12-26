@@ -104,6 +104,9 @@ class ApplePower:
         self.thread.join(timeout=3)
 
 
+# Bind the improved Apple collector; preserve WindowsEnergy and summarize.
+from apple_energy import ApplePower
+
 def open_meter(meta):
     try:
         if platform.system() == 'Windows':
