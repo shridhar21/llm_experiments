@@ -1,0 +1,92 @@
+[
+  {
+    "file": "results_mac_10q_pilot_v1/qwen/energy/groups/b34155d5d6514144a1d38e413d550793_Coding_18.json",
+    "qid": "Coding_18",
+    "n": 1,
+    "same_tokens": true,
+    "gap_ms": 0.0,
+    "apple_energy_status": "ok",
+    "apple_energy_json": "{\"status\": \"ok\", \"duration_s\": 114.748306167, \"method\": \"interval-average power times clipped interval duration\", \"boundary_allocation\": \"uniform power within each reported interval\", \"time_alignment\": \"host receive timestamp; pipe latency not calibrated\", \"sample_interval_ms\": 500, \"domains\": {\"CPU\": {\"j\": 604.2505533551971, \"observed_j\": 604.2505533551971, \"coverage\": 0.999428654224276, \"samples\": 227, \"max_gap_ms\": 9.084167, \"largest_interval_ms\": 516.88, \"subinterval_window\": false, \"status\": \"ok\"}, \"GPU\": {\"j\": 707.7447196225781, \"observed_j\": 707.7447196225781, \"coverage\": 0.999428654224276, \"samples\": 227, \"max_gap_ms\": 9.084167, \"largest_interval_ms\": 516.88, \"subinterval_window\": false, \"status\": \"ok\"}, \"ANE\": {\"j\": 0.0, \"observed_j\": 0.0, \"coverage\": 0.999428654224276, \"samples\": 227, \"max_gap_ms\": 9.084167, \"largest_interval_ms\": 516.88, \"subinterval_window\": false, \"status\": \"ok\"}, \"Combined\": {\"j\": 1311.9962321664436, \"observed_j\": 1311.9962321664436, \"coverage\": 0.999428654224276, \"samples\": 227, \"max_gap_ms\": 9.084167, \"largest_interval_ms\": 516.88, \"subinterval_window\": false, \"status\": \"ok\"}}}"
+  },
+  {
+    "file": "results_mac_10q_pilot_v1/qwen/energy/groups/b34155d5d6514144a1d38e413d550793_Finance_20.json",
+    "qid": "Finance_20",
+    "n": 1,
+    "same_tokens": true,
+    "gap_ms": 0.0,
+    "apple_energy_status": "ok",
+    "apple_energy_json": "{\"status\": \"ok\", \"duration_s\": 79.163463417, \"method\": \"interval-average power times clipped interval duration\", \"boundary_allocation\": \"uniform power within each reported interval\", \"time_alignment\": \"host receive timestamp; pipe latency not calibrated\", \"sample_interval_ms\": 500, \"domains\": {\"CPU\": {\"j\": 236.51109774673105, \"observed_j\": 236.51109774673105, \"coverage\": 0.9914143346859424, \"samples\": 156, \"max_gap_ms\": 644.920334, \"largest_interval_ms\": 513.7, \"subinterval_window\": false, \"status\": \"ok\"}, \"GPU\": {\"j\": 279.12558448457287, \"observed_j\": 279.12558448457287, \"coverage\": 0.9914143346859424, \"samples\": 156, \"max_gap_ms\": 644.920334, \"largest_interval_ms\": 513.7, \"subinterval_window\": false, \"status\": \"ok\"}, \"ANE\": {\"j\": 0.0, \"observed_j\": 0.0, \"coverage\": 0.9914143346859424, \"samples\": 156, \"max_gap_ms\": 644.920334, \"largest_interval_ms\": 513.7, \"subinterval_window\": false, \"status\": \"ok\"}, \"Combined\": {\"j\": 515.6377003103884, \"observed_j\": 515.6377003103884, \"coverage\": 0.9914143346859424, \"samples\": 156, \"max_gap_ms\": 644.920334, \"largest_interval_ms\": 513.7, \"subinterval_window\": false, \"status\": \"ok\"}}}"
+  },
+  {
+    "file": "results_mac_10q_pilot_v1/qwen/energy/groups/b34155d5d6514144a1d38e413d550793_General_13.json",
+    "qid": "General_13",
+    "n": 1,
+    "same_tokens": true,
+    "gap_ms": 0.0,
+    "apple_energy_status": "ok",
+    "apple_energy_json": "{\"status\": \"ok\", \"duration_s\": 45.579459959, \"method\": \"interval-average power times clipped interval duration\", \"boundary_allocation\": \"uniform power within each reported interval\", \"time_alignment\": \"host receive timestamp; pipe latency not calibrated\", \"sample_interval_ms\": 500, \"domains\": {\"CPU\": {\"j\": 91.84892372793502, \"observed_j\": 91.84892372793502, \"coverage\": 0.9918480248705397, \"samples\": 90, \"max_gap_ms\": 344.246125, \"largest_interval_ms\": 515.929999, \"subinterval_window\": false, \"status\": \"ok\"}, \"GPU\": {\"j\": 109.253435144243, \"observed_j\": 109.253435144243, \"coverage\": 0.9918480248705397, \"samples\": 90, \"max_gap_ms\": 344.246125, \"largest_interval_ms\": 515.929999, \"subinterval_window\": false, \"status\": \"ok\"}, \"ANE\": {\"j\": 0.0, \"observed_j\": 0.0, \"coverage\": 0.9918480248705397, \"samples\": 90, \"max_gap_ms\": 344.246125, \"largest_interval_ms\": 515.929999, \"subinterval_window\": false, \"status\": \"ok\"}, \"Combined\": {\"j\": 201.10440136542786, \"observed_j\": 201.10440136542786, \"coverage\": 0.9918480248705397, \"samples\": 90, \"max_gap_ms\": 344.246125, \"largest_interval_ms\": 515.929999, \"subinterval_window\": false, \"status\": \"ok\"}}}"
+  },
+  {
+    "file": "results_mac_10q_pilot_v1/qwen/energy/groups/b34155d5d6514144a1d38e413d550793_General_14.json",
+    "qid": "General_14",
+    "n": 1,
+    "same_tokens": true,
+    "gap_ms": 0.0,
+    "apple_energy_status": "ok",
+    "apple_energy_json": "{\"status\": \"ok\", \"duration_s\": 81.658630333, \"method\": \"interval-average power times clipped interval duration\", \"boundary_allocation\": \"uniform power within each reported interval\", \"time_alignment\": \"host receive timestamp; pipe latency not calibrated\", \"sample_interval_ms\": 500, \"domains\": {\"CPU\": {\"j\": 169.38582070196398, \"observed_j\": 169.38582070196398, \"coverage\": 0.9992072612198366, \"samples\": 161, \"max_gap_ms\": 6.157, \"largest_interval_ms\": 517.89, \"subinterval_window\": false, \"status\": \"ok\"}, \"GPU\": {\"j\": 202.504598917208, \"observed_j\": 202.504598917208, \"coverage\": 0.9992072612198366, \"samples\": 161, \"max_gap_ms\": 6.157, \"largest_interval_ms\": 517.89, \"subinterval_window\": false, \"status\": \"ok\"}, \"ANE\": {\"j\": 0.0, \"observed_j\": 0.0, \"coverage\": 0.9992072612198366, \"samples\": 161, \"max_gap_ms\": 6.157, \"largest_interval_ms\": 517.89, \"subinterval_window\": false, \"status\": \"ok\"}, \"Combined\": {\"j\": 371.88588437017495, \"observed_j\": 371.88588437017495, \"coverage\": 0.9992072612198366, \"samples\": 161, \"max_gap_ms\": 6.157, \"largest_interval_ms\": 517.89, \"subinterval_window\": false, \"status\": \"ok\"}}}"
+  },
+  {
+    "file": "results_mac_10q_pilot_v1/qwen/energy/groups/b34155d5d6514144a1d38e413d550793_General_15.json",
+    "qid": "General_15",
+    "n": 1,
+    "same_tokens": true,
+    "gap_ms": 0.0,
+    "apple_energy_status": "ok",
+    "apple_energy_json": "{\"status\": \"ok\", \"duration_s\": 129.716039875, \"method\": \"interval-average power times clipped interval duration\", \"boundary_allocation\": \"uniform power within each reported interval\", \"time_alignment\": \"host receive timestamp; pipe latency not calibrated\", \"sample_interval_ms\": 500, \"domains\": {\"CPU\": {\"j\": 271.66544184145204, \"observed_j\": 271.66544184145204, \"coverage\": 0.9993128792700896, \"samples\": 255, \"max_gap_ms\": 7.143125, \"largest_interval_ms\": 517.86, \"subinterval_window\": false, \"status\": \"ok\"}, \"GPU\": {\"j\": 320.3148338543219, \"observed_j\": 320.3148338543219, \"coverage\": 0.9993128792700896, \"samples\": 255, \"max_gap_ms\": 7.143125, \"largest_interval_ms\": 517.86, \"subinterval_window\": false, \"status\": \"ok\"}, \"ANE\": {\"j\": 0.14205034888600002, \"observed_j\": 0.14205034888600002, \"coverage\": 0.9993128792700896, \"samples\": 255, \"max_gap_ms\": 7.143125, \"largest_interval_ms\": 517.86, \"subinterval_window\": false, \"status\": \"ok\"}, \"Combined\": {\"j\": 592.1177224988282, \"observed_j\": 592.1177224988282, \"coverage\": 0.9993128792700896, \"samples\": 255, \"max_gap_ms\": 7.143125, \"largest_interval_ms\": 517.86, \"subinterval_window\": false, \"status\": \"ok\"}}}"
+  },
+  {
+    "file": "results_mac_10q_pilot_v1/qwen/energy/groups/b34155d5d6514144a1d38e413d550793_General_16.json",
+    "qid": "General_16",
+    "n": 1,
+    "same_tokens": true,
+    "gap_ms": 0.0,
+    "apple_energy_status": "ok",
+    "apple_energy_json": "{\"status\": \"ok\", \"duration_s\": 154.548267458, \"method\": \"interval-average power times clipped interval duration\", \"boundary_allocation\": \"uniform power within each reported interval\", \"time_alignment\": \"host receive timestamp; pipe latency not calibrated\", \"sample_interval_ms\": 500, \"domains\": {\"CPU\": {\"j\": 328.06081894009594, \"observed_j\": 328.06081894009594, \"coverage\": 0.9970880914978727, \"samples\": 303, \"max_gap_ms\": 341.172834, \"largest_interval_ms\": 518.919999, \"subinterval_window\": false, \"status\": \"ok\"}, \"GPU\": {\"j\": 387.4389018104583, \"observed_j\": 387.4389018104583, \"coverage\": 0.9970880914978727, \"samples\": 303, \"max_gap_ms\": 341.172834, \"largest_interval_ms\": 518.919999, \"subinterval_window\": false, \"status\": \"ok\"}, \"ANE\": {\"j\": 0.5573700721049999, \"observed_j\": 0.5573700721049999, \"coverage\": 0.9970880914978727, \"samples\": 303, \"max_gap_ms\": 341.172834, \"largest_interval_ms\": 518.919999, \"subinterval_window\": false, \"status\": \"ok\"}, \"Combined\": {\"j\": 716.0591419462421, \"observed_j\": 716.0591419462421, \"coverage\": 0.9970880914978727, \"samples\": 303, \"max_gap_ms\": 341.172834, \"largest_interval_ms\": 518.919999, \"subinterval_window\": false, \"status\": \"ok\"}}}"
+  },
+  {
+    "file": "results_mac_10q_pilot_v1/qwen/energy/groups/b34155d5d6514144a1d38e413d550793_General_17.json",
+    "qid": "General_17",
+    "n": 1,
+    "same_tokens": true,
+    "gap_ms": 0.0,
+    "apple_energy_status": "ok",
+    "apple_energy_json": "{\"status\": \"ok\", \"duration_s\": 1457.831183125, \"method\": \"interval-average power times clipped interval duration\", \"boundary_allocation\": \"uniform power within each reported interval\", \"time_alignment\": \"host receive timestamp; pipe latency not calibrated\", \"sample_interval_ms\": 500, \"domains\": {\"CPU\": {\"j\": 7889.461750125684, \"observed_j\": 7889.461750125684, \"coverage\": 0.9957500560327438, \"samples\": 2867, \"max_gap_ms\": 2551.435875, \"largest_interval_ms\": 901.22, \"subinterval_window\": false, \"status\": \"ok\"}, \"GPU\": {\"j\": 812.9000546016845, \"observed_j\": 812.9000546016845, \"coverage\": 0.9957500560327438, \"samples\": 2867, \"max_gap_ms\": 2551.435875, \"largest_interval_ms\": 901.22, \"subinterval_window\": false, \"status\": \"ok\"}, \"ANE\": {\"j\": 1.3738701629240002, \"observed_j\": 1.3738701629240002, \"coverage\": 0.9957500560327438, \"samples\": 2867, \"max_gap_ms\": 2551.435875, \"largest_interval_ms\": 901.22, \"subinterval_window\": false, \"status\": \"ok\"}, \"Combined\": {\"j\": 8703.611353923963, \"observed_j\": 8703.611353923963, \"coverage\": 0.9957500560327438, \"samples\": 2867, \"max_gap_ms\": 2551.435875, \"largest_interval_ms\": 901.22, \"subinterval_window\": false, \"status\": \"ok\"}}}"
+  },
+  {
+    "file": "results_mac_10q_pilot_v1/qwen/energy/groups/b34155d5d6514144a1d38e413d550793_General_5.json",
+    "qid": "General_5",
+    "n": 1,
+    "same_tokens": true,
+    "gap_ms": 0.0,
+    "apple_energy_status": "ok",
+    "apple_energy_json": "{\"status\": \"ok\", \"duration_s\": 102.054975, \"method\": \"interval-average power times clipped interval duration\", \"boundary_allocation\": \"uniform power within each reported interval\", \"time_alignment\": \"host receive timestamp; pipe latency not calibrated\", \"sample_interval_ms\": 500, \"domains\": {\"CPU\": {\"j\": 226.16121649834, \"observed_j\": 226.16121649834, \"coverage\": 0.9991679635216215, \"samples\": 201, \"max_gap_ms\": 12.296667, \"largest_interval_ms\": 522.419999, \"subinterval_window\": false, \"status\": \"ok\"}, \"GPU\": {\"j\": 269.6213724121059, \"observed_j\": 269.6213724121059, \"coverage\": 0.9991679635216215, \"samples\": 201, \"max_gap_ms\": 12.296667, \"largest_interval_ms\": 522.419999, \"subinterval_window\": false, \"status\": \"ok\"}, \"ANE\": {\"j\": 0.0, \"observed_j\": 0.0, \"coverage\": 0.9991679635216215, \"samples\": 201, \"max_gap_ms\": 12.296667, \"largest_interval_ms\": 522.419999, \"subinterval_window\": false, \"status\": \"ok\"}, \"Combined\": {\"j\": 495.78055082374, \"observed_j\": 495.78055082374, \"coverage\": 0.9991679635216215, \"samples\": 201, \"max_gap_ms\": 12.296667, \"largest_interval_ms\": 522.419999, \"subinterval_window\": false, \"status\": \"ok\"}}}"
+  },
+  {
+    "file": "results_mac_10q_pilot_v1/qwen/energy/groups/b34155d5d6514144a1d38e413d550793_Human_Behaviour_18.json",
+    "qid": "Human_Behaviour_18",
+    "n": 1,
+    "same_tokens": true,
+    "gap_ms": 0.0,
+    "apple_energy_status": "ok",
+    "apple_energy_json": "{\"status\": \"ok\", \"duration_s\": 121.43441125, \"method\": \"interval-average power times clipped interval duration\", \"boundary_allocation\": \"uniform power within each reported interval\", \"time_alignment\": \"host receive timestamp; pipe latency not calibrated\", \"sample_interval_ms\": 500, \"domains\": {\"CPU\": {\"j\": 306.951026693008, \"observed_j\": 306.951026693008, \"coverage\": 0.9990515338954221, \"samples\": 239, \"max_gap_ms\": 7.838334, \"largest_interval_ms\": 517.83, \"subinterval_window\": false, \"status\": \"ok\"}, \"GPU\": {\"j\": 367.490927931771, \"observed_j\": 367.490927931771, \"coverage\": 0.9990515338954221, \"samples\": 239, \"max_gap_ms\": 7.838334, \"largest_interval_ms\": 517.83, \"subinterval_window\": false, \"status\": \"ok\"}, \"ANE\": {\"j\": 0.034642927331999994, \"observed_j\": 0.034642927331999994, \"coverage\": 0.9990515338954221, \"samples\": 239, \"max_gap_ms\": 7.838334, \"largest_interval_ms\": 517.83, \"subinterval_window\": false, \"status\": \"ok\"}, \"Combined\": {\"j\": 674.4729138933183, \"observed_j\": 674.4729138933183, \"coverage\": 0.9990515338954221, \"samples\": 239, \"max_gap_ms\": 7.838334, \"largest_interval_ms\": 517.83, \"subinterval_window\": false, \"status\": \"ok\"}}}"
+  },
+  {
+    "file": "results_mac_10q_pilot_v1/qwen/energy/groups/b34155d5d6514144a1d38e413d550793_Human_Behaviour_3.json",
+    "qid": "Human_Behaviour_3",
+    "n": 1,
+    "same_tokens": true,
+    "gap_ms": 0.0,
+    "apple_energy_status": "ok",
+    "apple_energy_json": "{\"status\": \"ok\", \"duration_s\": 57.911725667, \"method\": \"interval-average power times clipped interval duration\", \"boundary_allocation\": \"uniform power within each reported interval\", \"time_alignment\": \"host receive timestamp; pipe latency not calibrated\", \"sample_interval_ms\": 500, \"domains\": {\"CPU\": {\"j\": 440.7885525203659, \"observed_j\": 440.7885525203659, \"coverage\": 0.9992933029964376, \"samples\": 115, \"max_gap_ms\": 6.558209, \"largest_interval_ms\": 512.85, \"subinterval_window\": false, \"status\": \"ok\"}, \"GPU\": {\"j\": 405.5197387502379, \"observed_j\": 405.5197387502379, \"coverage\": 0.9992933029964376, \"samples\": 115, \"max_gap_ms\": 6.558209, \"largest_interval_ms\": 512.85, \"subinterval_window\": false, \"status\": \"ok\"}, \"ANE\": {\"j\": 0.0, \"observed_j\": 0.0, \"coverage\": 0.9992933029964376, \"samples\": 115, \"max_gap_ms\": 6.558209, \"largest_interval_ms\": 512.85, \"subinterval_window\": false, \"status\": \"ok\"}, \"Combined\": {\"j\": 846.3057555363109, \"observed_j\": 846.3057555363109, \"coverage\": 0.9992933029964376, \"samples\": 115, \"max_gap_ms\": 6.558209, \"largest_interval_ms\": 512.85, \"subinterval_window\": false, \"status\": \"ok\"}}}"
+  }
+]

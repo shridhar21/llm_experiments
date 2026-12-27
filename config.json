@@ -1,0 +1,33 @@
+{
+ "models": {
+  "qwen": "Qwen/Qwen3-4B"
+ },
+ "revisions": {},
+ "dtype": "float16",
+ "attention": "eager",
+ "max_new_tokens": 1024,
+ "seed": 4931,
+ "warmups": 5,
+ "sample_ms": 20,
+ "idle_seconds": 30,
+ "apple_sample_ms": 500,
+ "rounds": {
+  "baseline": 3,
+  "energy": 3,
+  "deepspeed": 1
+ },
+ "thinking": false,
+ "carbon_g_per_kwh": null,
+ "question_count": 10,
+ "device": "mps",
+ "hardware": "Apple M4",
+ "system": "macOS-27.3-arm64-arm-64bit-Mach-O",
+ "device_uuid": null,
+ "mps_fallback": "0",
+ "model_key": "qwen",
+ "snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+ "bank_sha": "05d6a2a27b93bacf99885650a64575d50cf3a8ff652ee577a019ba0b5989a258",
+ "code_sha": "9dd3864ef4dcae4be301de293d5df61bd6dd240a17e304a02c11206edecac8dd",
+ "torch": "2.16.0",
+ "transformers": "4.57.3"
+}
